@@ -1,6 +1,21 @@
 # Katawa Shoujo — Frazy Amp
 
-> Русскоязычный фанатский путеводитель по визуальной новелле Four Leaf Studios.
+> Fan guide to Katawa Shoujo, the free visual novel by Four Leaf Studios: choice-by-choice walkthroughs for every route and ending, character profiles, credits and soundtrack. In 15 languages.
+> Фанатский путеводитель по визуальной новелле Katawa Shoujo: прохождения всех рутов и концовок, персонажи, создатели.
+
+## Facts
+
+- Developer: Four Leaf Studios. Full version released on January 4, 2012, free of charge.
+- Main routes: Shizune (2 endings), Hanako (3), Lilly (2), Emi (2), Rin (3).
+- A thirteenth ending, with Kenji, closes Act 1 if Hisao does not get on any route.
+
+## Walkthroughs in English
+
+- [Shizune](https://lolkinlol228.github.io/Katawa-Shoujo/en/shizune.html), [Hanako](https://lolkinlol228.github.io/Katawa-Shoujo/en/hanako.html), [Lilly](https://lolkinlol228.github.io/Katawa-Shoujo/en/lilly.html), [Emi](https://lolkinlol228.github.io/Katawa-Shoujo/en/emi.html), [Rin](https://lolkinlol228.github.io/Katawa-Shoujo/en/rin.html), [Kenji](https://lolkinlol228.github.io/Katawa-Shoujo/en/kenji.html)
+
+## Live wallpaper
+
+- [Rin and Hisao, 1-minute loop, MP4 2560×1440 60 fps](https://lolkinlol228.github.io/Katawa-Shoujo/wallpaper/rin-hisao.mp4); [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866867154)
 
 ## Об игре
 
@@ -14,3 +29,21 @@
 - [Рут Эми — хорошая и плохая концовки](https://lolkinlol228.github.io/Katawa-Shoujo/emi.html): Чтобы выйти на рут Эми, во время пробежки в первом акте выберите «Поднажать». Плохая концовка наступает в третьем акте, хорошая — в четвёртом.
 - [Рут Рин — три концовки и сцена в библиотеке](https://lolkinlol228.github.io/Katawa-Shoujo/rin.html): Для выхода на рут Рин в первом акте выберите «Не усердствовать» на пробежке, а позже — «Мне интересен кружок рисования».
 - [Финал с Кендзи и дополнительная сцена](https://lolkinlol228.github.io/Katawa-Shoujo/kenji.html): Финал с Кендзи завершает первый акт, если Хисао не вышел на рут одной из пяти героинь. Отдельного второго акта у Кендзи нет.
+
+## Languages
+
+- [Русский](https://lolkinlol228.github.io/Katawa-Shoujo/)
+- [English](https://lolkinlol228.github.io/Katawa-Shoujo/en/)
+- [Français](https://lolkinlol228.github.io/Katawa-Shoujo/fr/)
+- [日本語](https://lolkinlol228.github.io/Katawa-Shoujo/ja/)
+- [Español (Latinoamérica)](https://lolkinlol228.github.io/Katawa-Shoujo/es-419/)
+- [Deutsch](https://lolkinlol228.github.io/Katawa-Shoujo/de/)
+- [한국어](https://lolkinlol228.github.io/Katawa-Shoujo/ko/)
+- [Polski](https://lolkinlol228.github.io/Katawa-Shoujo/pl/)
+- [Português (Brasil)](https://lolkinlol228.github.io/Katawa-Shoujo/pt-BR/)
+- [简体中文](https://lolkinlol228.github.io/Katawa-Shoujo/zh-Hans/)
+- [繁體中文](https://lolkinlol228.github.io/Katawa-Shoujo/zh-Hant/)
+- [Italiano](https://lolkinlol228.github.io/Katawa-Shoujo/it/)
+- [Türkçe](https://lolkinlol228.github.io/Katawa-Shoujo/tr/)
+- [Українська](https://lolkinlol228.github.io/Katawa-Shoujo/uk/)
+- [Bahasa Indonesia](https://lolkinlol228.github.io/Katawa-Shoujo/id/)
