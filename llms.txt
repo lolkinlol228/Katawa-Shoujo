@@ -13,9 +13,12 @@
 
 - [Shizune](https://lolkinlol228.github.io/Katawa-Shoujo/en/shizune.html), [Hanako](https://lolkinlol228.github.io/Katawa-Shoujo/en/hanako.html), [Lilly](https://lolkinlol228.github.io/Katawa-Shoujo/en/lilly.html), [Emi](https://lolkinlol228.github.io/Katawa-Shoujo/en/emi.html), [Rin](https://lolkinlol228.github.io/Katawa-Shoujo/en/rin.html), [Kenji](https://lolkinlol228.github.io/Katawa-Shoujo/en/kenji.html)
 
-## Live wallpaper
+## Live wallpapers
 
 - [Rin and Hisao, 1-minute loop, MP4 2560×1440 60 fps](https://lolkinlol228.github.io/Katawa-Shoujo/wallpaper/rin-hisao.mp4); [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866867154)
+- [Hanako live wallpaper, 90-second loop, MP4 2560×1440 60 fps](https://lolkinlol228.github.io/Katawa-Shoujo/wallpaper/hanako-reading.mp4)
+- [Lilly and Hisao live wallpaper, 26-second loop, MP4 2560×1440 60 fps](https://lolkinlol228.github.io/Katawa-Shoujo/wallpaper/lilly-wheat.mp4)
+- [Lilly at the restaurant live wallpaper, 52-second loop, MP4 2560×1440 60 fps](https://lolkinlol228.github.io/Katawa-Shoujo/wallpaper/lilly-restaurant.mp4)
 
 ## Об игре
 
